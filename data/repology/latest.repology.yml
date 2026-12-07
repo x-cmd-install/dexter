@@ -1,15 +1,10 @@
-- repo: aur
-  srcname: dexter-bin
-  binname: dexter-bin
-  visiblename: dexter-bin
-  version: 0.6.0
-  origversion: 0.6.0-1
+- repo: homebrew
+  srcname: dexter
+  visiblename: dexter
+  version: 0.6.3
+  origversion: null
   status: outdated
-  summary: A fast, full-featured Elixir LSP optimized for large Elixir codebases
-  maintainers:
-    - pierrelegall@aur
-  licenses:
-    - MIT
+  summary: Automatic indexer for Postgres
 - repo: exherbo
   subrepo: arbor
   srcname: app-paludis/dexter
@@ -22,13 +17,18 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-paludis
-- repo: homebrew
-  srcname: dexter
-  visiblename: dexter
-  version: 0.6.3
-  origversion: null
+- repo: aur
+  srcname: dexter-bin
+  binname: dexter-bin
+  visiblename: dexter-bin
+  version: 0.6.0
+  origversion: 0.6.0-1
   status: outdated
-  summary: Automatic indexer for Postgres
+  summary: A fast, full-featured Elixir LSP optimized for large Elixir codebases
+  maintainers:
+    - pierrelegall@aur
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: dexter
   visiblename: dexter
@@ -36,6 +36,17 @@
   origversion: null
   status: newest
   summary: A fast, full-featured Elixir LSP optimized for large codebases
+  maintainers:
+    - happy.plan4249@valkor.net
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: dexter
+  visiblename: dexter
+  version: 0.7.2
+  origversion: null
+  status: newest
+  summary: Fast, full-featured Elixir LSP optimized for large codebases
   maintainers:
     - happy.plan4249@valkor.net
   licenses:

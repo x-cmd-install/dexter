@@ -36,7 +36,7 @@ Total: **34,164** lines of code across **222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,054 · **Forks**: 3,466 · **Open issues**: 87 · **Contributors**: 28
+- **Stars**: 28,058 · **Forks**: 3,466 · **Open issues**: 87 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -46,12 +46,21 @@ Total: **34,164** lines of code across **222** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 0 | 6 | 0 | 2 | 10 |
-| last180d | 2026-06-09 | 7 | 4 | 16 | 0 | 5 | 31 |
-| 360d | 2025-12-11 | 35 | 39 | 70 | 38 | 36 | 376 |
-| last720d | 2024-12-16 | 35 | 39 | 70 | 50 | 37 | 498 |
+| 30d | 2026-11-07 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-08 | 2 | 0 | 6 | 0 | 2 | 10 |
+| last180d | 2026-06-10 | 7 | 4 | 16 | 0 | 5 | 31 |
+| 360d | 2025-12-12 | 35 | 39 | 70 | 38 | 36 | 376 |
+| last720d | 2024-12-17 | 35 | 39 | 70 | 50 | 37 | 498 |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/dexter). **3** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.6.3` | ⚠️ outdated |
+| Nix unstable | `0.7.2` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +71,4 @@ Install metadata for dexter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:06:24Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:22:27Z._

@@ -36,22 +36,22 @@ Total: **34,164** lines of code across **222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,098 · **Forks**: 3,475 · **Open issues**: 88 · **Contributors**: 28
+- **Stars**: 28,101 · **Forks**: 3,472 · **Open issues**: 88 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 39 · **Open PRs**: 70 · **Closed issues**: 51 · **Open issues**: 37 · **Commits**: 498
+- **Releases**: 35 · **Merged PRs**: 39 · **Open PRs**: 69 · **Closed issues**: 51 · **Open issues**: 37 · **Commits**: 498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-23 | 1 | 0 | 6 | 0 | 2 | 0 |
-| last180d | 2026-06-25 | 5 | 2 | 15 | 0 | 5 | 25 |
-| 360d | 2025-12-27 | 35 | 39 | 70 | 39 | 36 | 362 |
-| last720d | 2025-01-01 | 35 | 39 | 70 | 51 | 37 | 498 |
+| 30d | 2026-11-23 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last180d | 2026-06-26 | 5 | 1 | 16 | 0 | 5 | 25 |
+| 360d | 2025-12-28 | 35 | 38 | 69 | 38 | 36 | 362 |
+| last720d | 2025-01-02 | 35 | 39 | 69 | 51 | 37 | 498 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for dexter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:14:28Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:13:49Z._

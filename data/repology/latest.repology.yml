@@ -1,10 +1,15 @@
-- repo: homebrew
-  srcname: dexter
-  visiblename: dexter
-  version: 0.6.3
-  origversion: null
+- repo: aur
+  srcname: dexter-bin
+  binname: dexter-bin
+  visiblename: dexter-bin
+  version: 0.8.1
+  origversion: 0.8.1-1
   status: outdated
-  summary: Automatic indexer for Postgres
+  summary: A fast, full-featured Elixir LSP optimized for large Elixir codebases
+  maintainers:
+    - pierrelegall@aur
+  licenses:
+    - MIT
 - repo: exherbo
   subrepo: arbor
   srcname: app-paludis/dexter
@@ -17,24 +22,19 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-paludis
-- repo: aur
-  srcname: dexter-bin
-  binname: dexter-bin
-  visiblename: dexter-bin
-  version: 0.6.0
-  origversion: 0.6.0-1
+- repo: homebrew
+  srcname: dexter
+  visiblename: dexter
+  version: 0.6.3
+  origversion: null
   status: outdated
-  summary: A fast, full-featured Elixir LSP optimized for large Elixir codebases
-  maintainers:
-    - pierrelegall@aur
-  licenses:
-    - MIT
+  summary: Automatic indexer for Postgres
 - repo: nix_stable_26_05
   srcname: dexter
   visiblename: dexter
   version: 0.7.2
   origversion: null
-  status: newest
+  status: outdated
   summary: A fast, full-featured Elixir LSP optimized for large codebases
   maintainers:
     - happy.plan4249@valkor.net
@@ -45,7 +45,7 @@
   visiblename: dexter
   version: 0.7.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast, full-featured Elixir LSP optimized for large codebases
   maintainers:
     - happy.plan4249@valkor.net
@@ -54,7 +54,7 @@
 - repo: nix_unstable
   srcname: dexter
   visiblename: dexter
-  version: 0.7.2
+  version: 0.8.2
   origversion: null
   status: newest
   summary: Fast, full-featured Elixir LSP optimized for large codebases
@@ -71,3 +71,15 @@
   summary: Address Book that goes hand in hand with Postler
   categories:
     - Networking/Mail
+- repo: vaur
+  srcname: dexter-bin
+  binname: dexter-bin
+  visiblename: dexter-bin
+  version: 0.8.1
+  origversion: 0.8.1-1
+  status: outdated
+  summary: A fast, full-featured Elixir LSP optimized for large Elixir codebases
+  maintainers:
+    - pierrelegall@aur
+  licenses:
+    - MIT

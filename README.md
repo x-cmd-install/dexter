@@ -36,31 +36,22 @@ Total: **34,164** lines of code across **222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,120 · **Forks**: 3,468 · **Open issues**: 89 · **Contributors**: 28
+- **Stars**: 28,119 · **Forks**: 3,468 · **Open issues**: 91 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 39 · **Open PRs**: 69 · **Closed issues**: 51 · **Open issues**: 38 · **Commits**: 498
+- **Releases**: 35 · **Merged PRs**: 39 · **Open PRs**: 72 · **Closed issues**: 51 · **Open issues**: 40 · **Commits**: 498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 5 | 0 | 2 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last180d | 2026-07-03 | 5 | 0 | 18 | 0 | 6 | 23 |
-| 360d | 2026-01-04 | 35 | 38 | 69 | 37 | 37 | 347 |
-| last720d | 2025-01-09 | 35 | 39 | 69 | 51 | 38 | 498 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/dexter). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.6.3` | ⚠️ outdated |
-| Nix unstable | `0.8.2` | ✅ latest |
+| 30d | 2026-12-01 | 0 | 0 | 6 | 0 | 4 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 8 | 0 | 4 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last180d | 2026-07-04 | 5 | 0 | 21 | 0 | 8 | 23 |
+| 360d | 2026-01-05 | 35 | 38 | 72 | 37 | 38 | 347 |
+| last720d | 2025-01-10 | 35 | 39 | 72 | 51 | 40 | 498 |
 
 ## Improve this data
 
@@ -71,4 +62,4 @@ Install metadata for dexter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:31:44Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:41:18Z._
